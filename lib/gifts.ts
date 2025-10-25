@@ -1,0 +1,75 @@
+// Virtual gifts catalog
+export const GIFTS = [
+  {
+    id: "rose",
+    name: "Rose",
+    emoji: "🌹",
+    price: 0.99,
+    description: "A beautiful red rose",
+    category: "romantic",
+  },
+  {
+    id: "heart",
+    name: "Heart",
+    emoji: "💜",
+    price: 1.99,
+    description: "A purple heart",
+    category: "romantic",
+  },
+  {
+    id: "kiss",
+    name: "Kiss",
+    emoji: "💋",
+    price: 1.99,
+    description: "A kiss",
+    category: "flirty",
+  },
+  {
+    id: "fire",
+    name: "Fire",
+    emoji: "🔥",
+    price: 2.99,
+    description: "You're hot!",
+    category: "flirty",
+  },
+  {
+    id: "diamond",
+    name: "Diamond",
+    emoji: "💎",
+    price: 4.99,
+    description: "A precious diamond",
+    category: "premium",
+  },
+  {
+    id: "champagne",
+    name: "Champagne",
+    emoji: "🍾",
+    price: 3.99,
+    description: "Let's celebrate!",
+    category: "celebration",
+  },
+  {
+    id: "sunset",
+    name: "Sunset",
+    emoji: "🌅",
+    price: 2.99,
+    description: "Beautiful sunset",
+    category: "romantic",
+  },
+  {
+    id: "star",
+    name: "Star",
+    emoji: "⭐",
+    price: 1.99,
+    description: "You're a star!",
+    category: "compliment",
+  },
+]
+
+export const GIFT_CATEGORIES = {
+  romantic: "Romantic",
+  flirty: "Flirty",
+  celebration: "Celebration",
+  compliment: "Compliment",
+  premium: "Premium",
+}
